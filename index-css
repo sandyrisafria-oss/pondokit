@@ -1,0 +1,14 @@
+
+.media-container {
+    display: flex;          /* Menyusun audio dan video berdampingan atau berurutan */
+    flex-direction: column; /* Menyusun ke bawah agar rapi */
+    gap: 20px;              /* Memberi jarak antar kotak media */
+    align-items: center;    /* Mengatur posisi tepat di tengah halaman */
+}
+
+video {
+    max-width: 100%;        /* Video tidak akan pecah/keluar dari layar HP */
+    height: auto;           /* Tinggi video menyesuaikan proporsi lebar */
+    border-radius: 6px;     /* Membuat sudut video menjadi agak melengkung */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Memberi efek bayangan halus */
+}

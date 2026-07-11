@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoSolusi - Solusi Digital untuk Masa Depan</title>
+    <meta name="description" content="Penyedia layanan Web Development, Mobile Apps, dan Digital Marketing terbaik untuk masa depan bisnis Anda.">
+    
+    <!-- Pemuatan CSS Mandiri untuk Mencegah Render Blocking -->
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --dark-blue: #0b1d33;
+            --light-bg: #f8f9fa;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { color: var(--text-color); line-height: 1.6; background-color: var(--white); }
+        
+        /* Header & Navigasi */
+        header { background: var(--white); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-weight: bold; color: var(--primary-color); display: flex; align-items: center; gap: 10px; }
+        nav a { margin-left: 20px; text-decoration: none; color: #555; font-size: 14px; }
+        
+        /* Hero Banner */
+        .hero { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: var(--white); padding: 100px 5%; text-align: left; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; font-weight: 700; }
+        .hero .btn { background: var(--primary-color); color: var(--white); padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-block; transition: 0.3s; }
+        .hero .btn:hover { background: #004085; }
+
+        /* Seksi Umum */
+        section { padding: 60px 5%; text-align: center; }
+        .section-title { margin-bottom: 40px; position: relative; font-size: 24px; color: var(--dark-blue); }
+        
+        /* Tentang Kami (Visi Misi) */
+        .about-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px; }
+        .card { background: var(--light-bg); padding: 30px; border-radius: 8px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        /* Tabel Layanan */
+        .table-responsive { overflow-x: auto; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; background: var(--white); }
+        th, td { border: 1px solid #dee2e6; padding: 12px; text-align: left; }
+        th { background-color: var(--dark-blue); color: var(--white); }
+        tr:nth-child(even) { background-color: var(--light-bg); }
+
+        /* Galeri */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .gallery-item img { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; background: #eee; }
+
+        /* Media Player Section */
+        .media-container { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; background: var(--dark-blue); color: var(--white); padding: 40px; border-radius: 8px; text-align: left; }
+        video, audio { width: 100%; border-radius: 5px; }
+
+        /* Kontak */
+        .contact-section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; text-align: left; }
+        .form-group { margin-bottom: 15px; }
+        .form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ced4da; border-radius: 4px; }
+        .btn-submit { background: var(--primary-color); color: var(--white); padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+
+        /* Footer */
+        footer { background: var(--dark-blue); color: #cbd5e1; padding: 40px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; font-size: 14px; }
+        footer h3 { color: var(--white); margin-bottom: 15px; }
+        footer ul { list-style: none; }
+        footer ul li { margin-bottom: 8px; }
+        footer a { color: #cbd5e1; text-decoration: none; }
+        .newsletter input { padding: 8px; width: 70%; border: none; border-radius: 4px 0 0 4px; }
+        .newsletter button { padding: 8px 15px; background: var(--primary-color); color: var(--white); border: none; border-radius: 0 4px 4px 0; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header role="banner">
+        <div class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 22h20L12 2zm0 3.99L19.53 19H4.47L12 5.99z"/></svg>
+            <span>TechnoSolusi</span>
+        </div>
+        <nav role="navigation" aria-label="Main Navigation">
+            <a href="#tentang">Tentang Kami</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#kontak">Hubungi Kami</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <main>
+        <section class="hero">
+            <h1>Solusi Digital<br>untuk Masa Depan</h1>
+            <a href="#kontak" class="btn">Pelajari Lebih Lanjut &rarr;</a>
+        </section>
+
+        <!-- Tentang Kami -->
+        <section id="tentang">
+            <h2 class="section-title">Tentang Kami</h2>
+            <p>Kami adalah pionir inovasi digital yang berkomitmen mempercepat transformasi bisnis Anda.</p>
+            <div class="about-container">
+                <div class="card">
+                    <h3>Visi</h3>
+                    <p>Menjadi pemimpin solusi teknologi terintegrasi berskala global yang berkelanjutan.</p>
+                </div>
+                <div class="card">
+                    <h3>Misi</h3>
+                    <p>Menghadirkan produk digital mutakhir yang aman, efisien, dan berorientasi pada kepuasan pengguna.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan Kami -->
+        <section id="layanan">
+            <h2 class="section-title">Layanan Kami</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Layanan</th>
+                            <th>Deskripsi</th>
+                            <th>Keunggulan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Web Development</td>
+                            <td>Pembuatan website korporat & e-commerce eksekutif.</td>
+                            <td>Responsif & Cepat</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Mobile Apps</td>
+                            <td>Pengembangan aplikasi berbasis Android dan iOS.</td>
+                            <td>UI/UX Modern</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Digital Marketing</td>
+                            <td>Optimasi SEO dan manajemen kampanye media sosial.</td>
+                            <td>Target Terukur</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Galeri -->
+        <section id="galeri">
+            <h2 class="section-title">Galeri Kami</h2>
+            <div class="gallery-grid">
+                <!-- Menggunakan loading="lazy" untuk menghemat memori RAM browser -->
+                <div class="gallery-item"><img src="https://picsum.photos" alt="Kolaborasi Tim" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://picsum.photos" alt="Ruang Kerja" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://picsum.photos" alt="Presentasi Proyek" loading="lazy"></div>
+            </div>
+        </section>
+
+        <!-- Bagian Video & Audio Profil -->
+        <section style="background: var(--light-bg);">
+            <div class="media-container">
+                <div>
+                    <h3>Company Profile Video</h3>
+                    <video id="companyVideo" controls preload="none" poster="https://picsum.photos">
+                        <source src="https://w3schools.com" type="video/mp4">
+                        Browser Anda tidak mendukung pemutar video.
+                    </video>
+                </div>
+                <div>
+                    <h3>Audio Presentation</h3>
+                    <audio id="companyAudio" controls preload="none">
+                        <source src="https://w3schools.com" type="audio/mpeg">
+                        Browser Anda tidak mendukung pemutar audio.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hubungi Kami -->
+        <section id="kontak" class="contact-section">
+            <div>
+                <h2 class="section-title" style="margin-bottom:20px;">Hubungi Kami</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nama Lengkap" required aria-label="Nama Lengkap">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Alamat Email" required aria-label="Alamat Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Pesan Anda" required aria-label="Pesan Anda"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Pesan</button>
+                </form>
+            </div>
+            <div>
